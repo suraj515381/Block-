@@ -38,17 +38,25 @@ footer{text-align:center;padding:15px;background:#faf7f6;color:var(--muted);font
 <main>
  <section class="product">
   <div class="hero" aria-label="Product photos">
-   <img class="slide active" src="images/hoodie-hood-detail.jpg" alt="Black zip hoodie with hood">
-   <img class="slide" src="images/hoodie-full-look.jpg" alt="Black hoodie styled with jeans">
-   <img class="slide" src="images/hoodie-front-look.jpg" alt="Front view of black zip hoodie">
-   <button class="nav prev" type="button" aria-label="Previous photo" onclick="move(-1)">‹</button>
-   <button class="nav next" type="button" aria-label="Next photo" onclick="move(1)">›</button>
-  </div>
-  <div class="thumbs">
-   <button class="thumb active" type="button" onclick="showSlide(0)" aria-label="Photo 1"><img src="images/hoodie-hood-detail.jpg" alt=""></button>
-   <button class="thumb" type="button" onclick="showSlide(1)" aria-label="Photo 2"><img src="images/hoodie-full-look.jpg" alt=""></button>
-   <button class="thumb" type="button" onclick="showSlide(2)" aria-label="Photo 3"><img src="images/hoodie-front-look.jpg" alt=""></button>
-  </div>
+  <img class="slide active" src="hoodie-hood-detail.jpg" alt="Black zip hoodie with hood">
+  <img class="slide" src="hoodie-full-look.jpg" alt="Black hoodie full look">
+  <img class="slide" src="hoodie-front-look.jpg" alt="Front view of black zip hoodie">
+
+  <button class="nav prev" onclick="move(-1)">‹</button>
+  <button class="nav next" onclick="move(1)">›</button>
+</div>
+
+<div class="thumbs">
+  <button class="thumb active" onclick="showSlide(0)">
+    <img src="hoodie-hood-detail.jpg">
+  </button>
+  <button class="thumb" onclick="showSlide(1)">
+    <img src="hoodie-full-look.jpg">
+  </button>
+  <button class="thumb" onclick="showSlide(2)">
+    <img src="hoodie-front-look.jpg">
+  </button>
+</div>
   <div class="eyebrow">Alan Jones Clothing</div>
   <h1>Men’s Solid Black Zip-Up Hooded Sweatshirt</h1>
   <a class="buy" href="https://link.amazon/B0e1wlS0Z" target="_blank" rel="noopener noreferrer">Amazon पर खरीदें</a>
