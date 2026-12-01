@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alan Jones Clothing men's black zip-up hooded sweatshirt.">
+<title>Black Zip Hoodie | Alan Jones Clothing</title>
+<style>
+:root{--ink:#211c1d;--muted:#746c6d;--accent:#5b202b;--soft:#f7f3f2;--line:#e9e1df}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+header{height:54px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.logo{font-weight:800;letter-spacing:1.1px;color:var(--accent);font-size:18px}
+main{width:min(100% - 28px,560px);margin:18px auto 34px}
+.product{text-align:center}
+.hero{position:relative;width:min(100%,360px);margin:0 auto;background:var(--soft);border-radius:12px;overflow:hidden;aspect-ratio:4/4.5}
+.slide{display:none;width:100%;height:100%;object-fit:contain}.slide.active{display:block}
+.nav{position:absolute;top:50%;transform:translateY(-50%);border:0;border-radius:50%;width:34px;height:34px;background:#ffffffdf;font-size:22px;cursor:pointer}
+.prev{left:8px}.next{right:8px}
+.thumbs{display:flex;justify-content:center;gap:7px;margin:8px auto 12px}
+.thumb{width:48px;height:54px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--soft);cursor:pointer}
+.thumb.active{border:2px solid var(--accent)}.thumb img{width:100%;height:100%;object-fit:cover}
+.eyebrow{font-size:11px;letter-spacing:1px;color:var(--accent);font-weight:700;text-transform:uppercase}
+h1{font-size:22px;line-height:1.25;margin:7px 0 13px}
+.buy{display:block;width:min(100%,360px);margin:0 auto 20px;padding:13px 16px;border-radius:8px;background:#f5a623;color:#21170c;text-decoration:none;font-weight:800;font-size:16px}
+.details{border-top:1px solid var(--line);padding-top:15px;text-align:left}
+.details h2{font-size:17px;margin:0 0 10px}
+.price{font-size:22px;color:var(--accent);font-weight:800;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+td{padding:8px 5px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:42%;font-weight:700;color:#51494b}
+.note{font-size:11px;color:var(--muted);line-height:1.5;margin-top:12px}
+footer{text-align:center;padding:15px;background:#faf7f6;color:var(--muted);font-size:11px}
+@media(min-width:700px){main{margin-top:24px}.hero{width:330px}}
+</style>
+</head>
+<body>
+<header><div class="logo">STYLE PICKS</div></header>
+<main>
+ <section class="product">
+  <div class="hero" aria-label="Product photos">
+   <img class="slide active" src="images/hoodie-hood-detail.jpg" alt="Black zip hoodie with hood">
+   <img class="slide" src="images/hoodie-full-look.jpg" alt="Black hoodie styled with jeans">
+   <img class="slide" src="images/hoodie-front-look.jpg" alt="Front view of black zip hoodie">
+   <button class="nav prev" type="button" aria-label="Previous photo" onclick="move(-1)">‹</button>
+   <button class="nav next" type="button" aria-label="Next photo" onclick="move(1)">›</button>
+  </div>
+  <div class="thumbs">
+   <button class="thumb active" type="button" onclick="showSlide(0)" aria-label="Photo 1"><img src="images/hoodie-hood-detail.jpg" alt=""></button>
+   <button class="thumb" type="button" onclick="showSlide(1)" aria-label="Photo 2"><img src="images/hoodie-full-look.jpg" alt=""></button>
+   <button class="thumb" type="button" onclick="showSlide(2)" aria-label="Photo 3"><img src="images/hoodie-front-look.jpg" alt=""></button>
+  </div>
+  <div class="eyebrow">Alan Jones Clothing</div>
+  <h1>Men’s Solid Black Zip-Up Hooded Sweatshirt</h1>
+  <a class="buy" href="https://link.amazon/B0e1wlS0Z" target="_blank" rel="noopener noreferrer">Amazon पर खरीदें</a>
+ </section>
+ <section class="details">
+  <h2>Product Details</h2>
+  <p class="price">₹649</p>
+  <table>
+   <tr><td>Brand</td><td>Alan Jones Clothing</td></tr>
+   <tr><td>Colour</td><td>Black</td></tr>
+   <tr><td>Model / Style No.</td><td>SS-401</td></tr>
+   <tr><td>Product Type</td><td>Hooded Sweatshirt</td></tr>
+   <tr><td>Neck Style</td><td>Hooded Neck</td></tr>
+   <tr><td>Closure</td><td>Full Front Zipper</td></tr>
+   <tr><td>Fit</td><td>Regular</td></tr>
+   <tr><td>Pattern</td><td>Solid</td></tr>
+   <tr><td>Sleeve</td><td>Long Sleeve</td></tr>
+   <tr><td>Pockets</td><td>Side Pockets</td></tr>
+   <tr><td>Hem</td><td>Ribbed Hem</td></tr>
+   <tr><td>Season</td><td>Winter</td></tr>
+   <tr><td>Occasion</td><td>Casual</td></tr>
+   <tr><td>Country of Origin</td><td>India</td></tr>
+   <tr><td>Item Weight</td><td>200 g</td></tr>
+  </table>
+  <p class="note">Amazon पर कीमत, साइज़ और उपलब्धता बदल सकती है। खरीदने से पहले Amazon पेज पर नवीनतम जानकारी जाँच लें।</p>
+ </section>
+</main>
+<footer>STYLE PICKS · Fashion product collection</footer>
+<script>
+let current=0;
+const slides=[...document.querySelectorAll('.slide')];
+const thumbs=[...document.querySelectorAll('.thumb')];
+function showSlide(n){current=(n+slides.length)%slides.length;slides.forEach((e,i)=>e.classList.toggle('active',i===current));thumbs.forEach((e,i)=>e.classList.toggle('active',i===current))}
+function move(step){showSlide(current+step)}
+</script>
+</body>
+</html>
